@@ -25,5 +25,6 @@ The frontend would need to query the API to get information about cards, so the 
 The backend side would need 2 classes:
 * Movie Card
 * Movie Deck
+
 The information from both these classed would be passed as a json object, so we would need to_json method.
 
