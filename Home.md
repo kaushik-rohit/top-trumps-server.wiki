@@ -17,4 +17,13 @@ Our project idea is to build a react based web version of a popular cards game. 
 * Travis CI as the continuous integration tool
 * CodeCoverage, Coveralls as the code quality tools
 
+## API Description
+The frontend would need to query the API to get information about cards, so the API calls that we would need are
+* get_card_information (params)
+* get_randomized_deck (params)
+
+The backend side would need 2 classes:
+* Movie Card
+* Movie Deck
+The information from both these classed would be passed as a json object, so we would need to_json method.
 
