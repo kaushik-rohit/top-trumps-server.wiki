@@ -28,3 +28,7 @@ The backend side would need 2 classes:
 
 The information from both these classed would be passed as a json object, so we would need to_json method.
 
+## Additional Desired Features
+* Actor and Director card and deck
+* Randomized deck, that contains a mix of actor, director and movie cards
+* Hint option i.e letting human player know some characteristic of computer card so he can make a better move.
