@@ -12,7 +12,7 @@ Our project idea is to build a react based web version of a popular cards game. 
 
 ## Technologies to be used
 * Python flask for building the REST API
-* React for designing the game UI
+* React for designing the game UI ([github.com/mingYi-ch/ASE_Client](https://github.com/mingYi-ch/ASE_Client)
 * MongoDB for as the database
 * Travis CI as the continuous integration tool
 * CodeCoverage, Coveralls as the code quality tools
