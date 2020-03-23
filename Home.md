@@ -32,3 +32,23 @@ The information from both these classed would be passed as a json object, so we 
 * Actor and Director card and deck
 * Randomized deck, that contains a mix of actor, director and movie cards
 * Hint option i.e letting human player know some characteristic of computer card so he can make a better move.
+
+## Sprints documentation
+
+### Sprint 1 (23rd - 29th March)
+- We will have our sprint meeting weekly on Monday from 12-12:30pm.
+- We decided to use Github Actions for Continuous Integration, since it already provides us integrated tools that we wish to use. i.e coveralls, sonar qube
+- We decided to have data (mongodb server) in a separate docker image.
+- Tasks for this sprint:
+
+  a) Joey works on creating the docker and CI for mongodb server and also migrating the movies data from csv to mongodb.
+
+  b) Rohit works on creating the docker and CI environment for flask server. He will also work on creating the necessary API calls and test it with the database.
+
+  c) Timo works on creating the docker and CI environment for client and possibly also the react UI for movie card.
+
+For the tasks, we will all coordinate on docker and CI environment.
+
+
+### Sprint 2 (30th March - 5th April)
+....
