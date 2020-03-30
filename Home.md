@@ -35,7 +35,7 @@ The information from both these classed would be passed as a json object, so we 
 
 ## Sprints documentation
 
-### Sprint 1 (23rd - 29th March)
+### Sprint 1 (23rd - 27th March)
 - We will have our sprint meeting weekly on Monday from 12-12:30pm.
 - We decided to use Github Actions for Continuous Integration, since it already provides us integrated tools that we wish to use. i.e coveralls, sonar qube
 - We decided to have data (mongodb server) in a separate docker image.
@@ -51,7 +51,7 @@ For the tasks, we will all coordinate on docker and CI environment.
 
 
 ### Sprint 2 (30th March - 5th April)
-#### Previous Sprint Discussion
+#### Previous Sprint Reflection
 
 - Rohit worked on the server. Server repo now has Dockerize, Actions and coveralls configured.
 - Timo worked on the client. Client repo now has Dockerize and Actions configure.
@@ -65,5 +65,32 @@ For the tasks, we will all coordinate on docker and CI environment.
 - How to persist data inside the dockerized mongodb? We every new docker run or image, the data is lost and not persisted.
 
    **Solution**: We need to keep the data on localhost and point it to docker.
-### Sprint2 deliverables
-...
+
+#### Tasks for this Sprint
+- Ming works on setting up Docker and CI and persisting the movies data.
+   
+    **Deliverables** 
+      
+      a) configured Dockerfile 
+      
+      b) Configured actions.yml for CI 
+      
+      c) docker image with movies data
+
+- Rohit works on docker-compose and configuring server to access mongodb 
+
+    **Deliverables**
+
+     a) docker-compose.yml
+
+     b) a query that connects to mongodb docker and fetches a random movie data.
+
+- Timo works on the client to implement basic UI components
+
+    **Deliverables**
+
+     a) main game board UI with some buttons and selectables
+
+     b) UI for movie card (if time allows)
+
+### Sprint 3 (6th April - 10th April)
