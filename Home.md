@@ -51,4 +51,19 @@ For the tasks, we will all coordinate on docker and CI environment.
 
 
 ### Sprint 2 (30th March - 5th April)
-....
+#### Previous Sprint Discussion
+
+- Rohit worked on the server. Server repo now has Dockerize, Actions and coveralls configured.
+- Timo worked on the client. Client repo now has Dockerize and Actions configure.
+- Ming worked on mongodb and he wrote a script to convert csv data to mongodb. We can also now run mongo server inside docker.
+
+#### Some Challenges we faced:
+- understanding the flow of push and pull requests.
+
+   **Solution**: We decided to use simplified gitflow from now. That is master would be used for release, develop would be the current branch reflecting latest changes and we would have separate feature branch for any new code and pull requests needs to be opened to get it merge to develop
+
+- How to persist data inside the dockerized mongodb? We every new docker run or image, the data is lost and not persisted.
+
+   **Solution**: We need to keep the data on localhost and point it to docker.
+### Sprint2 deliverables
+...
