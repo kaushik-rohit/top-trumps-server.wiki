@@ -59,3 +59,23 @@ For the tasks, we will all coordinate on docker and CI environment.
      b) UI for movie card (if time allows)
 
 ### Sprint 3 (6th April - 10th April)
+#### Previous Sprint Reflection
+
+- Rohit added docker compose and action configuration for automatically pushing the images to dockerhub.
+- Timo worked on the UI of client 
+- Ming worked on writing db queries to fetch movies information for cards and deck.
+
+#### Some Challenges we faced:
+- different ways to configure docker compose when using separate github repository was confusing. The suggested solutions were, organizing repository in a way that all of them lie in one root repo or having them as submodule.
+
+- After understanding the docker compose, the solution to fetch other images from Dockerhub was used. The Docker compose now resides in client repo.
+
+#### Tasks for this Sprint
+- Ming works on setting up Docker and CI and persisting the movies data.
+  
+- Rohit works on docker-compose and configuring server to access mongodb 
+
+- Timo works on the client to implement basic UI components
+
+
+### Sprint 3 (20th April - 24th April)
