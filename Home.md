@@ -12,7 +12,7 @@ Our project idea is to build a react based web version of a popular cards game. 
 
 ## Technologies to be used
 * Python flask for building the REST API
-* React for designing the game UI ([github.com/mingYi-ch/ASE_Client](https://github.com/mingYi-ch/ASE_Client))
+* React for designing the game UI 
 * MongoDB as the database
 * Github Actions as the continuous integration tool
 * CodeCoverage, Coveralls as the code quality tools
@@ -35,3 +35,10 @@ The information from both these classed would be passed as a json object, so we 
 
 ## Sprints documentation
 The weekly sprint meeting discussion can be found [here](https://github.com/kaushik-rohit/top-trumps-server/wiki/Sprint-Documentation)
+
+## Code
+- [client](https://github.com/mingYi-ch/top-trumps-client)
+
+- [server](https://github.com/kaushik-rohit/top-trumps-server)
+
+- [database](https://github.com/mingYi-ch/top-trumps-mongoDB)
