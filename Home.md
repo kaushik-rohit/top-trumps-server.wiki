@@ -16,6 +16,8 @@ Our project idea is to build a react based web version of a popular cards game. 
 * MongoDB as the database
 * Github Actions as the continuous integration tool
 * CodeCoverage, Coveralls as the code quality tools
+* Dockerfiles to specify Docker images for each of the three architecture parts
+* Docker compose to connect all three parts on DockerHub
 
 ## API Description
 The frontend would need to query the API to get information about cards, so the API calls that we would need are
