@@ -79,3 +79,16 @@ For the tasks, we will all coordinate on docker and CI environment.
 
 
 ### Sprint 3 (20th April - 24th April)
+#### Previous Sprint Reflection
+- Docker compose has been added to the client repo
+
+- Database has been set up
+
+- Basic UI and game logic is done
+
+#### Tasks for this Sprint
+- Ming works on server queries.
+  
+- Rohit works on UI for game rules page
+
+- Timo works on implementing the game logic
