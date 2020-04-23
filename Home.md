@@ -24,6 +24,9 @@ The frontend would need to query the API to get information about cards, so the 
 * get_card_information (params)
 * get_randomized_deck (params)
 
+## REST API Specification
+* fetch movie card information
+`'/game/<int:game_id>/<int:round_num>', methods=['GET']`
 The backend side would need 2 classes:
 * Movie Card
 * Movie Deck
