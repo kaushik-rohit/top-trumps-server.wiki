@@ -78,7 +78,7 @@ For the tasks, we will all coordinate on docker and CI environment.
 - Timo works on the client to implement basic UI components
 
 
-### Sprint 3 (20th April - 24th April)
+### Sprint 4 (20th April - 24th April)
 #### Previous Sprint Reflection
 - Docker compose has been added to the client repo
 
@@ -93,7 +93,7 @@ For the tasks, we will all coordinate on docker and CI environment.
 
 - Timo works on implementing the game logic
 
-### Sprint 4 (27th April - 1st May)
+### Sprint 5 (27th April - 1st May)
 ### Previous Sprint Reflection
 - Timo had problem connecting the mongodb database to server inside the docker containers.
 - Ming completed the work on queries, the queries can now return movies data with random ordering
@@ -105,5 +105,5 @@ For the tasks, we will all coordinate on docker and CI environment.
 - Timo works on updating the client application to make use of the data from mongodb and also updates some of the
 game UI
 
-### Sprint 5 (4th May - 8th May)
+### Sprint 6 (4th May - 8th May)
 ....
