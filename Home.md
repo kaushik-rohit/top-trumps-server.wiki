@@ -28,7 +28,7 @@ The frontend would need to query the API to get information about cards, so the 
 ## REST API Specification
 * fetch movie card information <br />
   * Path and method <br />
-   `/game/<int:game_id>/<int:round_num>`
+   `/game/<int:game_num>`
    `methods=['GET']`
   
   * keys of the returned document <br />
