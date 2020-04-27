@@ -92,3 +92,18 @@ For the tasks, we will all coordinate on docker and CI environment.
 - Rohit works on UI for game rules page
 
 - Timo works on implementing the game logic
+
+### Sprint 4 (27th April - 1st May)
+### Previous Sprint Reflection
+- Timo had problem connecting the mongodb database to server inside the docker containers.
+- Ming completed the work on queries, the queries can now return movies data with random ordering
+- Rohit worked on adding UI for rules page. He decided to make use of Materials UI for frontend
+
+#### Tasks for this Sprint
+- Ming works on unit testing
+- Rohit works on UI and migrating the login UI to materials framework also fixing the issue with docker
+- Timo works on updating the client application to make use of the data from mongodb and also updates some of the
+game UI
+
+### Sprint 5 (4th May - 8th May)
+....
