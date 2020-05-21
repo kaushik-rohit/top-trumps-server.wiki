@@ -54,6 +54,23 @@ The weekly sprint meeting discussion can be found [here](https://github.com/kaus
 ## Agile strategy (Kanban)
 During the project, we loosely followed a Kanban strategy. More specifically, we organized work in weekly sprints and planned and tracked progress using Kanban boards. Lists of kept up-to-date Kanban boards can be found on the respective repositories under tab _Projects_.
 
+## Git practices
+We followed the Gitflow strategy:
+- For individual features/tasks, work on a new branch, create pull requests into _develop_ branch as soon as done.
+- Pull requests are reviewed by at least one of the peer group members and then merged on GitHub.
+- Versioning/Tagging: Given the fact that we only have to the deliver the application once, we only use one version number, namely for the final delivery. The final version tagging on the _develop_ then provides the occasion to merge branch _develop_ into _master_ and freeze development.
+
+## Testing
+- Client: We decided against testing the ReactJS-based Client code, since the industry tends to advise not to spend resources on testing well-established, thoroughly tested frameworks, such as ReactJS. However, ReactJS provides a live linting-tool out of the box, which was used regularly during frontend development.
+- Server: TODO
+- Database: TODO
+
+## Documentation
+This wiki page is the main documentation of the project. Further documentation can be found in the following places:
+- Top-level-README: Project overview, Quickstart, etc.
+- Repository-READMEs: Mostly Docker instructions for building and running Docker containers containing the respective code, locally.
+- Sourcecode: We decided against an automated documentation tool, as since this application is not intended to be used e.g. as a white-box framework, there is no use in providing documentation for every single method resp. function. Furthermore, we avoided commenting functionality, which reveals itself obvious, when studying the code. Hence, we only provided in-code comments only when actually useful, e.g. to explain to the user from where data is fetched, for putting TODOs, or explaining complex constructs, etc.
+
 
 ## Code
 - [client](https://github.com/mingYi-ch/top-trumps-client)
