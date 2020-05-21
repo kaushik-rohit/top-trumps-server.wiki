@@ -10,14 +10,14 @@ Our project idea is to build a react based web version of a popular cards game. 
 * If the feature selected by user has a better value than his/her opponent, the user wins the round and gains point.
 * The player with highest point at the end of 10 rounds wins the game.
 
-## Technologies to be used
-* Python flask for building the REST API
-* React for designing the game UI 
-* MongoDB as the database
-* Github Actions as the continuous integration tool
-* CodeCoverage, Coveralls as the code quality tools
-* Dockerfiles to specify Docker images for each of the three architecture parts
-* Docker compose to connect all three parts on DockerHub
+## Technologies used, and why
+* Python Flask for building the REST API (very efficient to expose REST APIs using an extremely lean syntax in Python). 
+* ReactJS for designing the game UI (well-established stateful JS framework) 
+* MongoDB as the database (document store, optimal for saving & querying semi-structured data)
+* GitHub Actions as the continuous integration tool (extremely-well integrated into GitHub, is relatively new and we wanted to try it out)
+* CodeCoverage, Coveralls as the code quality tools (TODO: add reason why we use it)
+* Dockerfiles to specify Docker images for each of the three architecture parts (can be configured efficiently, when basing images on popular, existing ones)
+* Docker compose to connect all three parts on DockerHub (easy-to use when it comes to let Docker-ized microservices interoperate with eachother)
 
 ## API Description
 The frontend would need to query the API to get information about cards, so the API calls that we would need are
@@ -50,6 +50,9 @@ The weekly sprint meeting discussion can be found [here](https://github.com/kaus
 * Using GitHub Actions in the respective repositories, the images for the server as well as for the database part are built upon commits being pushed to the develop branch and uploaded to DockerHub.
 * With a docker-compose.yml file in the client's repository, we let the three microservices parts interact with each other, by retrieving the images for the server and the database part from DockerHub.
 * To scale the application, it would be possible to do so by scaling all three microservices (client, server, database) using e.g. a Docker Swarm, in which the number of running containers per service can be dynamically scaled and thus, the workload be balanced. Scaling is possible for all of the three microservices, as the application is state-less, meaning that since the application neither writes onto the server nor onto the database, we could scale the number of autonomously running containers without running into consistency issues.
+
+## Agile strategy (Kanban)
+During the project, we loosely followed a Kanban strategy. More specifically, we organized work in weekly sprints and planned and tracked progress using Kanban boards. Lists of kept up-to-date Kanban boards can be found on the respective repositories under tab _Projects_.
 
 
 ## Code
