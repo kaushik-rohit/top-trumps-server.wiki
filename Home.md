@@ -35,7 +35,8 @@ The frontend would need to query the API to get information about cards, so the 
     Integer
   * Additional Info
     * Year Range bound: (1915, 2016)
-    * All genres: ['Documentary', 'History', 'Mystery', 'Family', 'Fantasy', 'Horror', 'Animation', 'War', 'Adventure', 'Music', 'Comedy', 'Western', 'Action', 'Drama', 'Science Fiction', 'Crime', 'Romance', 'Foreign', 'Thriller']
+    * All genres: 
+`['Documentary', 'History', 'Mystery', 'Family', 'Fantasy', 'Horror', 'Animation', 'War', 'Adventure', 'Music', 'Comedy', 'Western', 'Action', 'Drama', 'Science Fiction', 'Crime', 'Romance', 'Foreign', 'Thriller']`
 
 * Fetch movie card information <br />
   * Path and method <br />
