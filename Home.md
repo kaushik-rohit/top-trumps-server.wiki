@@ -26,15 +26,23 @@ The frontend would need to query the API to get information about cards, so the 
 
 
 ## REST API Specification
-* fetch movie card information <br />
+* Count movies based on filtering condition <br />
   * Path and method <br />
-   `/game/<int:game_num>`
+   `/game/yearFrom/yearTo/genre/moviesCount`
    `methods=['GET']`
   
-  * keys of the returned document <br />
-  `['rating', 'poster_path', 'revenue', 'popularity', 'budget', 'title', 'runtime']`
+  * Returned value <br />
+    Integer
+
+* Fetch movie card information <br />
+  * Path and method <br />
+   `/game/yearFrom/yearTo/genre/<int:game_num>`
+   `methods=['GET']`
+  
+  * Keys of the returned document <br />
+  `['rating', 'imdb_id', 'poster_path', 'revenue', 'popularity', 'budget', 'title', 'runtime']`
   * number of returned objects <br />
-  `20 (10 cards for each player) for one round`
+  `20 (10 cards for each player) for one game`
 
 
 ## Additional Desired Features
