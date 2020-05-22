@@ -28,7 +28,7 @@ The frontend would need to query the API to get information about cards, so the 
 ## REST API Specification
 * Count movies based on filtering condition <br />
   * Path and method <br />
-   `/game/yearFrom/yearTo/genre/moviesCount`
+   `/yearFrom/yearTo/genre/moviesCount`
    `methods=['GET']`
   
   * Returned value <br />
