@@ -15,7 +15,7 @@ Our project idea is to build a react based web version of a popular cards game. 
 * ReactJS for designing the game UI (well-established stateful JS framework) 
 * MongoDB as the database (document store, optimal for saving & querying semi-structured data)
 * GitHub Actions as the continuous integration tool (extremely-well integrated into GitHub, is relatively new and we wanted to try it out)
-* CodeCoverage, Coveralls as the code quality tools (TODO: add reason why we use it)
+* CodeCoverage, Coveralls as the code quality tools, we use coveralls because it is the most popular coverage application which provides easy integration for github projects and CI. It is also free to use on public repositories.
 * Dockerfiles to specify Docker images for each of the three architecture parts (can be configured efficiently, when basing images on popular, existing ones)
 * Docker compose to connect all three parts on DockerHub (easy-to use when it comes to let Docker-ized microservices interoperate with eachother)
 
@@ -62,8 +62,8 @@ We followed the Gitflow strategy:
 
 ## Testing
 - Client: We decided against testing the ReactJS-based Client code, since the industry tends to advise not to spend resources on testing well-established, thoroughly tested frameworks, such as ReactJS. However, ReactJS provides a live linting-tool out of the box, which was used regularly during frontend development.
-- Server: TODO
-- Database: TODO
+- Server: We use pytest for testing the code which is written in python. Pytest is a popular library for testing and provide good functionality of mocking as well. It can generate coverage file that can be used by coveralls. Our test code coverage for Server is 82%.
+- Database: We don't develop a test suite for the database because it is only a mongodb instance that holds the movies data. Although smaller test for checking proper insertion of data from csv is done.
 
 ## Documentation
 This wiki page is the main documentation of the project. Further documentation can be found in the following places:
