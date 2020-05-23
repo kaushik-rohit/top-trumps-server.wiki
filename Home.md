@@ -40,7 +40,7 @@ The frontend would need to query the API to get information about cards, so the 
 
 * Fetch movie card information <br />
   * Path and method <br />
-   `/game/yearFrom/yearTo/genre/<int:game_num>`
+   `/game/yearFrom/yearTo/genre`
    `methods=['GET']`
   
   * Keys of the returned document <br />
