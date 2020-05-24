@@ -97,3 +97,6 @@ This wiki page is the main documentation of the project. Further documentation c
 - [server](https://github.com/kaushik-rohit/top-trumps-server)
 
 - [database](https://github.com/mingYi-ch/top-trumps-mongoDB)
+
+## Demo
+![demo](https://github.com/mingYi-ch/top-trumps-client/blob/master/img/top_trumps_anim.gif)
