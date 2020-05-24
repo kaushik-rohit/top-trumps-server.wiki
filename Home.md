@@ -1,14 +1,14 @@
 # Top Trumps: Movies, a React based Web game
 
 Our project idea is to build a react based web version of a popular cards game. The rules of the game are listed below:
-* There are two players. For our basic version of the game, we will have one user player and other computer player.
-* There can be multiple round to the game. We decide to keep the round limited to 10.
-* In every round, both player gets assigned a card randomly from the deck.
-* Deck is just a random sample of cards generated from our Movies dataset. For every game, we will sample 52 (or X) cards from the dataset for a given year.
-* Every card includes the movie poster, a small description of movie and some feature of the movie like revenue, budget, year of release, number of languages, ratings
-* Each user alternatively takes turn and select one feature to compete on.
-* If the feature selected by user has a better value than his/her opponent, the user wins the round and gains point.
-* The player with highest point at the end of 10 rounds wins the game.
+* There are two players. For our basic version of the game, we will have one user player and a computer player as the opponent, while only the player selects features to compete on.
+* Each game consists of a fixed number of 10 rounds, thus there are 20 movie cards in one game deck.
+* In every round, both players get assigned a card randomly from the deck.
+* Card decks are randomized samples of cards generated from [The Movies Dataset (Kaggle)](https://www.kaggle.com/rounakbanik/the-movies-dataset). For every game, we will sample 52 (or X) cards from the dataset for a given year.
+* Every card includes the movie poster, a small description of movie and some features of the movie, e.g., revenue, budget, year of release, number of languages, ratings
+* In each round, the user selects a feature on their card on which to compete on, while the features on the computer's card are hidden. Up until the user has selected a feature, the computer's card only reveals the movie title and poster.
+* If the feature selected by user has a better value than his/her opponent, the user wins the round and gains a point.
+* The player with the highest amount of points at the end of 10 rounds wins the game.
 
 ## Technologies used, and why
 * Python Flask for building the REST API (very efficient to expose REST APIs using an extremely lean syntax in Python). 
@@ -52,10 +52,10 @@ The frontend would need to query the API to get information about cards, so the 
 ## Additional Desired Features
 * Actor and Director card and deck
 * Randomized deck, that contains a mix of actor, director and movie cards
-* Hint option i.e letting human player know some characteristic of computer card so he can make a better move.
+* Hint option i.e letting human player know some characteristic of computer card so they can make a better move.
 
 ## Sprints documentation
-The weekly sprint meeting discussion can be found [here](https://github.com/kaushik-rohit/top-trumps-server/wiki/Sprint-Documentation)
+The documentation of our weekly sprint meeting discussions can be found on wiki page [Sprint-Documentation](https://github.com/kaushik-rohit/top-trumps-server/wiki/Sprint-Documentation)
 
 ## Microservices
 * All three repositories feature a Dockerfile, which gets triggered upon merging pull requests into the develop or master branch and can be used to build Docker images on which the microservices will eventually base on.
@@ -64,25 +64,24 @@ The weekly sprint meeting discussion can be found [here](https://github.com/kaus
 * To scale the application, it would be possible to do so by scaling all three microservices (client, server, database) using e.g. a Docker Swarm, in which the number of running containers per service can be dynamically scaled and thus, the workload be balanced. Scaling is possible for all of the three microservices, as the application is state-less, meaning that since the application neither writes onto the server nor onto the database, we could scale the number of autonomously running containers without running into consistency issues.
 
 ## Agile strategy (Kanban)
-During the project, we loosely followed a Kanban strategy. More specifically, we organized work in weekly sprints and planned and tracked progress using Kanban boards. Lists of kept up-to-date Kanban boards can be found on the respective repositories under tab _Projects_.
+During the project, we loosely followed a Kanban strategy. More specifically, we organized work in weekly sprints and planned and tracked progress using Kanban boards. Lists of up-to-date-kept Kanban boards can be found on the respective repositories under tab _Projects_.
 
 ## Git practices
 We followed the Gitflow strategy:
-- For individual features/tasks, work on a new branch, create pull requests into _develop_ branch as soon as done.
-- Pull requests are reviewed by at least one of the peer group members and then merged on GitHub.
-- Versioning/Tagging: Given the fact that we only have to the deliver the application once, we only use one version number, namely for the final delivery. The final version tagging on the _develop_ then provides the occasion to merge branch _develop_ into _master_ and freeze development.
+- For individual features/tasks, we worked on a new branch and then created pull requests into the _develop_ branch as soon as done.
+- Pull requests are reviewed by at least one of the peer group members and then merged directly on GitHub.
+- Versioning/Tagging: Given the fact that we only have to the deliver the application once, we only tagged version numbers at the final stage of the project. The final version tagging on the _develop_ then provides the occasion to merge branch _develop_ into _master_ and freeze development.
 
 ## Testing
-- Client: We decided against testing the ReactJS-based Client code, since the industry tends to advise not to spend resources on testing well-established, thoroughly tested frameworks, such as ReactJS. However, ReactJS provides a live linting-tool out of the box, which was used regularly during frontend development.
+- Client: We decided against testing the ReactJS-based Client code, since the industry tends to advise not to spend resources on testing well-established, thoroughly tested JavaScript frameworks. However, ReactJS provides a live linting-tool out of the box, which was used regularly during frontend development.
 - Server: We use pytest for testing the code which is written in python. Pytest is a popular library for testing and provide good functionality of mocking as well. It can generate coverage file that can be used by coveralls. Our test code coverage for Server is 82%.
-- Database: We don't develop a test suite for the database because it is only a mongodb instance that holds the movies data. Although smaller test for checking proper insertion of data from csv is done.
+- Database: We don't develop a test suite for the database because it is simply an unmodified mongodb instance that holds the movies data. Although smaller tests for checking proper insertion of data from CSV have been done.
 
 ## Documentation
 This wiki page is the main documentation of the project. Further documentation can be found in the following places:
 - Top-level-README: Project overview, Quickstart, etc.
 - Repository-READMEs: Mostly Docker instructions for building and running Docker containers containing the respective code, locally.
-- Sourcecode: We decided against an automated documentation tool, as since this application is not intended to be used e.g. as a white-box framework, there is no use in providing documentation for every single method resp. function. Furthermore, we avoided commenting functionality, which reveals itself obvious, when studying the code. Hence, we only provided in-code comments only when actually useful, e.g. to explain to the user from where data is fetched, for putting TODOs, or explaining complex constructs, etc.
-
+- Sourcecode: We decided against an automated documentation tool, as since this application is not intended to be used e.g. as a white-box framework, there is no use in providing documentation for every single method resp., function part of the code. Furthermore, we avoided commenting functionality, which reveals itself obvious, when studying the code. Hence, we provided in-code comments only when actually useful, e.g. to explain to the reader from where data is fetched, for putting TODOs, or explaining complex constructs, etc.
 
 ## Code
 - [client](https://github.com/mingYi-ch/top-trumps-client)
