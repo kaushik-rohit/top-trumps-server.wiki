@@ -66,11 +66,19 @@ The documentation of our weekly sprint meeting discussions can be found on wiki 
 ## Agile strategy (Kanban)
 During the project, we loosely followed a Kanban strategy. More specifically, we organized work in weekly sprints and planned and tracked progress using Kanban boards. Lists of up-to-date-kept Kanban boards can be found on the respective repositories under tab _Projects_.
 
+The below image show the projects for server repository. As can be seen we divided our work into three projects namely, CI, API, & testing.
+![projects](https://github.com/kaushik-rohit/top-trumps-server/blob/master/docs/server_projects.png)
+
+We used the following kanban board for our work which incorporate the review phase.
+![kanban-board](https://github.com/kaushik-rohit/top-trumps-server/blob/master/docs/kanban_board_server.png)
+
 ## Git practices
 We followed the Gitflow strategy:
 - For individual features/tasks, we worked on a new branch and then created pull requests into the _develop_ branch as soon as done.
 - Pull requests are reviewed by at least one of the peer group members and then merged directly on GitHub.
 - Versioning/Tagging: Given the fact that we only have to the deliver the application once, we only tagged version numbers at the final stage of the project. The final version tagging on the _develop_ then provides the occasion to merge branch _develop_ into _master_ and freeze development.
+
+![branching](https://github.com/kaushik-rohit/top-trumps-server/blob/master/docs/server_branching.png)
 
 ## Testing
 - Client: We decided against testing the ReactJS-based Client code, since the industry tends to advise not to spend resources on testing well-established, thoroughly tested JavaScript frameworks. However, ReactJS provides a live linting-tool out of the box, which was used regularly during frontend development.
