@@ -4,7 +4,7 @@ Our project idea is to build a react based web version of a popular cards game. 
 * There are two players. For our basic version of the game, we will have one user player and a computer player as the opponent, while only the player selects features to compete on.
 * Each game consists of a fixed number of 10 rounds, thus there are 20 movie cards in one game deck.
 * In every round, both players get assigned a card randomly from the deck.
-* Card decks are randomized samples of cards generated from [The Movies Dataset (Kaggle)](https://www.kaggle.com/rounakbanik/the-movies-dataset). For every game, we will sample 52 (or X) cards from the dataset for a given year.
+* Card decks are randomized samples of cards generated from [The Movies Dataset (Kaggle)](https://www.kaggle.com/rounakbanik/the-movies-dataset). For every game, we sample 20 cards from the dataset for a given year range and genre.
 * Every card includes the movie poster, a small description of movie and some features of the movie, e.g., revenue, budget, year of release, number of languages, ratings
 * In each round, the user selects a feature on their card on which to compete on, while the features on the computer's card are hidden. Up until the user has selected a feature, the computer's card only reveals the movie title and poster.
 * If the feature selected by user has a better value than his/her opponent, the user wins the round and gains a point.
