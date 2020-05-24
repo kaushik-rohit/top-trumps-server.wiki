@@ -55,7 +55,7 @@ The frontend would need to query the API to get information about cards, so the 
 * Hint option i.e letting human player know some characteristic of computer card so they can make a better move.
 
 ## Sprints documentation
-The documentation of our weekly sprint meeting discussions can be found on wiki page [Sprint-Documentation](https://github.com/kaushik-rohit/top-trumps-server/wiki/Sprint-Documentation)
+The documentation of our weekly sprint meeting discussions can be found on wiki page [Sprint-Documentation](https://github.com/kaushik-rohit/top-trumps-server/wiki/Sprint-Documentation). Here we also discuss some challenges faced in each sprint and what solution we used to overcome the challenges.
 
 ## Microservices
 * All three repositories feature a Dockerfile, which gets triggered upon merging pull requests into the develop or master branch and can be used to build Docker images on which the microservices will eventually base on.
